@@ -254,24 +254,28 @@ Exponentiation is built into R:
 ```
 
 Write a function called `expo` that uses a loop to calculate the same result.
+Assume `power` is a non-negative integer.
 
 ```{r, echo=-1}
 expo <- function(base, power) {
   result <- 1
-  for (i in seq(power)) {
+  for (i in seq_len(power)) {
     result <- result * base
   }
   return(result)
 }
 expo(2, 4)
+expo(2, 0)
 ```
 
 :::::::::::::::  solution
 
+`seq_len(0)` is empty, so the loop runs zero times and `result` stays at 1.
+
 ```r
 expo <- function(base, power) {
   result <- 1
-  for (i in seq(power)) {
+  for (i in seq_len(power)) {
     result <- result * base
   }
   return(result)
