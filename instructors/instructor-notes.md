@@ -49,6 +49,20 @@ and creating packages:
 7. [Dynamic reports with knitr](../episodes/07-knitr-R.Rmd)
 8. [Making packages in R](../episodes/08-making-packages-R.Rmd)
 
+The remaining episodes (episodes 9–15, prefixed with `supp-`) are **supplementary**
+episodes rather than a continuation of the core sequence. They expand on specific
+foundational topics (RStudio, addressing data, reading/writing CSV files, factors,
+data structures, the call stack, and loops in R) and can be woven in selectively
+or shared as follow-up reading depending on your learners' background and available time:
+
+9. [Introduction to RStudio](../episodes/09-supp-intro-rstudio.Rmd)
+10. [Addressing Data](../episodes/10-supp-addressing-data.Rmd)
+11. [Reading and Writing CSV Files](../episodes/11-supp-read-write-csv.Rmd)
+12. [Understanding Factors](../episodes/12-supp-factors.Rmd)
+13. [Data Types and Structures](../episodes/13-supp-data-structures.Rmd)
+14. [The Call Stack](../episodes/14-supp-call-stack.Rmd)
+15. [Loops in R](../episodes/15-supp-loops-in-depth.Rmd)
+
 ## Using Git in RStudio
 
 Some instructors will demo RStudio's git integration at some point during the
