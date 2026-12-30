@@ -73,8 +73,16 @@ Inside the function, we use a [return statement](../learners/reference.md#return
 ## Automatic Returns
 
 In R, it is not necessary to include the return statement.
-R automatically returns whichever variable is on the last line of the body of the function.
-While in the learning phase, we will explicitly define the return statement.
+R automatically returns whichever value is evaluated on the last line of the body of the function.
+For example, `fahrenheit_to_celsius` could equivalently be written without `return()` or an intermediate variable:
+
+```{r}
+fahrenheit_to_celsius <- function(temp_F) {
+  (temp_F - 32) * 5 / 9
+}
+```
+
+While in the learning phase, we will explicitly define the return statement to make it clear what each function sends back.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
